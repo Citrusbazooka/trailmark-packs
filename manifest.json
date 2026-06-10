@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "generated_at": "2026-06-10T21:02:35.170Z",
+  "packs": [
+    {
+      "id": "at-test",
+      "trail_id": "at",
+      "section": 0,
+      "label": "AT test pack",
+      "url": "https://raw.githubusercontent.com/Citrusbazooka/trailmark-packs/main/packs/at-test-v2026.06.10.pmtiles",
+      "version": "2026.06.10",
+      "built_at": "2026-06-10T21:02:35.170Z",
+      "source": "usgs-topo",
+      "file": "at-test-v2026.06.10.pmtiles",
+      "bytes": 5189914,
+      "sha256": "26b6c91aaf2f7b34f042d35956ab4b22470226f17fe7ed7b5b41c134dee89ae5",
+      "tile_count": 190,
+      "minzoom": 0,
+      "maxzoom": 12,
+      "bbox": [
+        -73.125,
+        43.06889,
+        -71.71875,
+        45.08904
+      ]
+    }
+  ]
+}
